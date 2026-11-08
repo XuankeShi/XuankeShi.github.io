@@ -10,6 +10,19 @@ title: Publications
 
 <div class="publication-list">
   <article class="publication-item">
+    <a class="publication-image" href="https://arxiv.org/pdf/2610.10400" aria-label="Self-correction Optimization for Interleaved Multimodal Generation">
+      <img src="{{ '/images/paper/sco.webp' | relative_url }}" alt="Self-correction optimization overview and interleaved generation results" loading="lazy">
+    </a>
+    <div class="publication-details">
+      <span class="publication-year">2026</span>
+      <h2><a href="https://arxiv.org/pdf/2610.10400">Self-correction Optimization for Interleaved Multimodal Generation</a></h2>
+      <p class="publication-authors">Xin You, Zhiwen Ning, Zukai Chen, Minghui Zhang, <strong>Xuanke Shi</strong>, Hanxiao Zhang, Jingsong Liu, Jie Yang, Quan Wang, Yun Gu</p>
+      <p class="publication-venue">arXiv preprint, 2026</p>
+      <div class="publication-links"><a href="https://arxiv.org/pdf/2610.10400">Paper</a></div>
+    </div>
+  </article>
+
+  <article class="publication-item">
     <a class="publication-image" href="https://arxiv.org/pdf/2608.24119" aria-label="TransPhy: Visual In-Context Learning for Physically Grounded Image Editing">
       <img src="{{ '/images/paper/transphy.webp' | relative_url }}" alt="TransPhy qualitative image-editing results" loading="lazy">
     </a>
