@@ -25,8 +25,8 @@ layout: academic
   <li>Streaming and autoregressive video generation</li>
   <li>Layout-controlled image generation</li>
   <li>Digital human generation and avatar animation</li>
-  <li>Unified multimodal models for perception and generation</li>
-  <li>3D vision and robotic manipulation, including bin picking</li>
+  <li>Unified multimodal models</li>
+  <!-- <li>3D vision and robotic manipulation, including bin picking</li> -->
 </ul>
   <!-- <p>My current research focuses on AIGC. I wish to devote my talent to this meaningful cause and bring well-being to society.</p> -->
 </section>
