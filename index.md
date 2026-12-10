@@ -9,9 +9,9 @@ layout: academic
 
   <p>Here is <strong>Xuanke Shi (史璇珂)</strong>.</p>
 
-  <p>I am currently a Researcher at <strong>SenseTime Research</strong>. Previously, I received my M.Eng. degree from Zhejiang University in 2020<!--, advised by <a href="https://person.zju.edu.cn/linzhiwei">R.A. Zhiwei Lin</a>, <a href="https://person.zju.edu.cn/shenhongyao">Prof. Hongyao Shen</a>, and <a href="https://person.zju.edu.cn/0096151">Prof. Jianzhong Fu</a>-->.</p>
+  <p>I am currently a Researcher at <strong>SenseTime Research</strong>. Previously, I received my M.Eng. degree from Zhejiang University in 2020<!--, advised by <a href="https://person.zju.edu.cn/linzhiwei">R.A. Zhiwei Lin</a>, <a href="https://person.zju.edu.cn/shenhongyao">Prof. Hongyao Shen</a>, and <a href="https://person.zju.edu.cn/0096151">Prof. Jianzhong Fu</a>-->. If you are interested in any aspect of my research, I would love to chat and collaborate. Please email me at <a href="mailto:xuanke_shi@zju.edu.cn">xuanke_shi@zju.edu.cn</a>.</p>
 
-  <p>If you are interested in any aspect of my research, I would love to chat and collaborate. Please email me at <a href="mailto:xuanke_shi@zju.edu.cn">Xuanke_Shi@zju.edu.cn</a>.</p>
+  <!--<p>If you are interested in any aspect of my research, I would love to chat and collaborate. Please email me at <a href="mailto:xuanke_shi@zju.edu.cn">xuanke_shi@zju.edu.cn</a>.</p>-->
 
   <h2>Research Interests</h2>
   <ul>
