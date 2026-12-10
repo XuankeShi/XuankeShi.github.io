@@ -13,14 +13,22 @@ layout: academic
 
   <!--<p>If you are interested in any aspect of my research, I would love to chat and collaborate. Please email me at <a href="mailto:xuanke_shi@zju.edu.cn">xuanke_shi@zju.edu.cn</a>.</p>-->
 
-  <h2>Research Interests</h2>
+  <!-- <h2>Research Interests</h2>
   <ul>
-    <li>3D Face Reconstruction</li>
-    <li>AIGC, e.g. GAN, Diffusion Model, Rectified Flow, VLM, MLLM, Unified Understanding and Generation</li>
-    <li>Robotics, e.g. Grasping and Manipulation Tasks, 3D Vision, Bin-Picking</li>
-  </ul>
-
-  <p>My current research focuses on AIGC. I wish to devote my talent to this meaningful cause and bring well-being to society.</p>
+    <li>Autoregressive video generation</li>
+    <li>DigitalHuman adn avatar</li>
+    <li>AIGC, e.g. Diffusion Model, VLM, MLLM, UMM</li>
+    <li>Robotics, 3D Vision, Bin-Picking</li>
+  </ul> -->
+<h2>Research Interests</h2>
+<ul>
+  <li>Streaming and autoregressive video generation</li>
+  <li>Layout-controlled image generation</li>
+  <li>Digital human generation and avatar animation</li>
+  <li>Unified multimodal models for perception and generation</li>
+  <li>3D vision and robotic manipulation, including bin picking</li>
+</ul>
+  <!-- <p>My current research focuses on AIGC. I wish to devote my talent to this meaningful cause and bring well-being to society.</p> -->
 </section>
 
 <section class="academic-section">
