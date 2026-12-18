@@ -41,7 +41,7 @@ layout: academic
     <a class="project-image" href="https://arxiv.org/abs/2607.06560"><img src="{{ '/images/paper/sensenova-vision.webp' | relative_url }}" alt="Vision as Unified Multimodal Generation" loading="lazy"></a>
     <div class="project-content">
       <h3><a href="https://arxiv.org/abs/2607.06560">Vision as Unified Multimodal Generation</a></h3>
-      <p class="project-meta"><strong>Core Contributor · 2026</strong></p>
+      <p class="project-meta"><strong>Core Contributor · ICLR 2027</strong></p>
       <p>A unified multimodal generation framework that reformulates object detection, keypoint estimation, segmentation, depth estimation, surface-normal prediction, point-map generation, and camera-pose estimation within a unified multimodal model.</p>
       <p class="project-links"><a href="https://arxiv.org/abs/2607.06560">Paper</a> · <a href="https://github.com/OpenSenseNova/SenseNova-Vision">Code</a></p>
     </div>
@@ -71,6 +71,7 @@ layout: academic
 <section class="academic-section academic-news">
   <h2>News</h2>
   <div class="academic-news-list">
+    <p><time datetime="2026-12">Dec 2026</time><span><a href="https://arxiv.org/abs/2607.06560">Vision as Unified Multimodal Generation</a> and <a href="https://arxiv.org/pdf/2610.10400">Self-correction Optimization for Interleaved Multimodal Generation</a> have been accepted to <strong>ICLR 2027</strong>.</span></p>
     <p><time datetime="2026-07">Jul 2026</time><span>Released <a href="https://arxiv.org/abs/2607.06560">Vision as Unified Multimodal Generation</a> and the SenseNova-Vision model and corpus.</span></p>
     <p><time datetime="2025-11">Nov 2025</time><span>Released <a href="https://opensensenova.github.io/ConsistCompose/">ConsistCompose</a> which was accepted by CVPR 2026.</span></p>
     <p><time datetime="2024-07">Jul 2024</time><span><a href="https://www.sensetime.com/cn/product-detail?categoryId=51134571&amp;scene=2%2Fscene.xhtmls">Vimi</a>, SenseTime's controllable character video generation model, was selected as one of <a href="https://m.c114.com.cn/w13-1267456.html">WAIC 2024's “Eight Treasures”</a>.</span></p>

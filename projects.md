@@ -4,7 +4,7 @@ page_class: projects-page
 permalink: /projects/index.html
 title: Projects
 ---
-Lastest Update: 18th Jan 2025&nbsp;  [中文版本 (Chinese Version)](https://xuankeshi.github.io/file/projects-zh/)
+Latest Update: 18th Dec 2026&nbsp;  [中文版本 (Chinese Version)](https://xuankeshi.github.io/file/projects-zh/)
 
 # Projects
 
@@ -14,7 +14,7 @@ Lastest Update: 18th Jan 2025&nbsp;  [中文版本 (Chinese Version)](https://xu
 
 SenseNova-Vision formulates heterogeneous computer-vision tasks in the native text and image generation spaces of a unified multimodal model. A single model supports detection, OCR, keypoint estimation, segmentation, depth estimation, surface-normal prediction, point maps, and camera-pose estimation without task-specific prediction heads.
 
-**Role:** Core Contributor · 2026<br>
+**Role:** Core Contributor · ICLR 2027<br>
 [Paper](https://arxiv.org/abs/2607.06560) · [Code](https://github.com/OpenSenseNova/SenseNova-Vision)
 
 <div align="center">

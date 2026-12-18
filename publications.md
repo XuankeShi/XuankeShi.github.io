@@ -14,11 +14,24 @@ title: Publications
       <img src="{{ '/images/paper/sco.webp' | relative_url }}" alt="Self-correction optimization overview and interleaved generation results" loading="lazy">
     </a>
     <div class="publication-details">
-      <span class="publication-year">2026</span>
+      <span class="publication-year">2027</span>
       <h2><a href="https://arxiv.org/pdf/2610.10400">Self-correction Optimization for Interleaved Multimodal Generation</a></h2>
       <p class="publication-authors">Xin You, Zhiwen Ning, Zukai Chen, Minghui Zhang, <strong>Xuanke Shi</strong>, Hanxiao Zhang, Jingsong Liu, Jie Yang, Quan Wang, Yun Gu</p>
-      <p class="publication-venue">arXiv preprint, 2026</p>
+      <p class="publication-venue">International Conference on Learning Representations (ICLR), 2027</p>
       <div class="publication-links"><a href="https://arxiv.org/pdf/2610.10400">Paper</a></div>
+    </div>
+  </article>
+
+  <article class="publication-item">
+    <a class="publication-image" href="https://arxiv.org/abs/2607.06560" aria-label="Vision as Unified Multimodal Generation">
+      <img src="{{ '/images/paper/sensenova-vision.webp' | relative_url }}" alt="SenseNova-Vision paper preview" loading="lazy">
+    </a>
+    <div class="publication-details">
+      <span class="publication-year">2027</span>
+      <h2><a href="https://arxiv.org/abs/2607.06560">Vision as Unified Multimodal Generation</a></h2>
+      <p class="publication-authors">Xiaoyang Han<sup>*</sup>, Jianhua Li<sup>*</sup>, Kewang Deng<sup>*</sup>, Zukai Chen<sup>*</sup>, <strong>Xuanke Shi</strong><sup>*</sup>, Sihan Wang<sup>*</sup>, Boxuan Li<sup>*</sup>, Linyan Wang<sup>*</sup>, Siyi Xie, Xin You, Jinsheng Quan, Zhongang Cai, Haiwen Diao, Ziwei Liu, Lei Yang, Dahua Lin, Quan Wang<sup>*</sup></p>
+      <p class="publication-venue">International Conference on Learning Representations (ICLR), 2027 · <sup>*</sup> Core Contributors</p>
+      <div class="publication-links"><a href="https://arxiv.org/abs/2607.06560">Paper</a><a href="https://github.com/OpenSenseNova/SenseNova-Vision">Code</a><a href="https://huggingface.co/spaces/sensenova/SenseNova-Vision">Demo</a><a href="https://huggingface.co/collections/sensenova/sensenova-vision">Hugging Face</a></div>
     </div>
   </article>
 
@@ -45,19 +58,6 @@ title: Publications
       <p class="publication-authors">Jinsheng Quan, Jianhua Li, Siyi Xie, <strong>Xuanke Shi</strong>, Kewang Deng, Zukai Chen, Feifei Shao, Lei Yang, Quan Wang, Yawei Luo</p>
       <p class="publication-venue">AAAI Conference on Artificial Intelligence (AAAI), 2027</p>
       <div class="publication-links"><a href="https://arxiv.org/abs/2608.14138">Paper</a></div>
-    </div>
-  </article>
-
-  <article class="publication-item">
-    <a class="publication-image" href="https://arxiv.org/abs/2607.06560" aria-label="Vision as Unified Multimodal Generation">
-      <img src="{{ '/images/paper/sensenova-vision.webp' | relative_url }}" alt="SenseNova-Vision paper preview" loading="lazy">
-    </a>
-    <div class="publication-details">
-      <span class="publication-year">2026</span>
-      <h2><a href="https://arxiv.org/abs/2607.06560">Vision as Unified Multimodal Generation</a></h2>
-      <p class="publication-authors">Xiaoyang Han<sup>*</sup>, Jianhua Li<sup>*</sup>, Kewang Deng<sup>*</sup>, Zukai Chen<sup>*</sup>, <strong>Xuanke Shi</strong><sup>*</sup>, Sihan Wang<sup>*</sup>, Boxuan Li<sup>*</sup>, Linyan Wang<sup>*</sup>, Siyi Xie, Xin You, Jinsheng Quan, Zhongang Cai, Haiwen Diao, Ziwei Liu, Lei Yang, Dahua Lin, Quan Wang<sup>*</sup></p>
-      <p class="publication-venue">Technical Report, 2026 · <sup>*</sup> Core Contributors</p>
-      <div class="publication-links"><a href="https://arxiv.org/abs/2607.06560">Paper</a><a href="https://github.com/OpenSenseNova/SenseNova-Vision">Code</a><a href="https://huggingface.co/spaces/sensenova/SenseNova-Vision">Demo</a><a href="https://huggingface.co/collections/sensenova/sensenova-vision">Hugging Face</a></div>
     </div>
   </article>
 

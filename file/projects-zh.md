@@ -5,7 +5,7 @@ permalink: /file/projects-zh/index.html
 title: Projects-zh
 ---
 
-更新时间：2026/07/11 &nbsp;  [English Version (英文)](https://xuankeshi.github.io/projects/)
+更新时间：2026/12/18 &nbsp;  [English Version (英文)](https://xuankeshi.github.io/projects/)
 
 # 项目
 <br>
@@ -14,7 +14,7 @@ title: Projects-zh
 
 **SenseNova-Vision** 将不同的计算机视觉任务统一表述在多模态模型原生的文本与图像生成空间中。无需针对具体任务设计预测头，单一模型即可支持目标检测、OCR、关键点估计、图像分割、深度估计、表面法线预测、点图生成与相机位姿估计等任务。
 
-**角色：** 核心贡献者 · 2026<br>
+**角色：** 核心贡献者 · ICLR 2027<br>
 [论文](https://arxiv.org/abs/2607.06560) · [代码](https://github.com/OpenSenseNova/SenseNova-Vision)
 
 <div align="center">
